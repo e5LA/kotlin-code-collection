@@ -12,6 +12,7 @@ Snippets are organized by category, and each is implemented in a self-contained 
 
 | Category      | Description                             |
 |---------------|-----------------------------------------|
+| [`json/`](json/README.md) | JSON serialization and deserialization |
 | `strings/`    | String operations and transformations   |
 | `numbers/`    | Math, number theory, formatting         |
 | `collections/`| List, set, and map utilities            |
